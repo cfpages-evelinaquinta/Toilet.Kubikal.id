@@ -3,8 +3,8 @@
   "target_repo": "cfpages-evelinaquinta/Toilet.Kubikal.id",
   "source_origin": "https://wp3.codev.id",
   "donor_repo": "cfpages-evelinaquinta/Kubikal.id",
-  "restored_count": 110,
-  "total_bytes": 5708907,
+  "restored_count": 116,
+  "total_bytes": 5868163,
   "restored": [
     {
       "path": "wp-content/plugins/astra-sites/inc/lib/onboarding/assets/dist/template-preview/main.js",
@@ -665,6 +665,43 @@
       "source": "https://wp3.codev.id/wp-includes/js/comment-reply.min.js?ver=7.1.4",
       "blob_sha": "ee46a4fe01a03ecb1ac69d505c65d3380420a47c",
       "size": 2950
+    },
+    {
+      "path": "wp-content/plugins/elementor/assets/js/chunks/lightbox-lightbox.min.js",
+      "source": "https://wp3.codev.id/wp-content/plugins/elementor/assets/js/chunks/lightbox-lightbox.min.js?ver=4.3.3",
+      "blob_sha": "7b380e3fba34445781ca1312759e9c64c2fc0919",
+      "size": 78316
+    },
+    {
+      "path": "wp-content/plugins/elementor/assets/lib/dialog/dialog.min.js",
+      "source": "https://wp3.codev.id/wp-content/plugins/elementor/assets/lib/dialog/dialog.min.js?ver=4.9.3",
+      "blob_sha": "3c02afcf2caea3f1b57f4a601ef4855727c3b18e",
+      "size": 11622
+    },
+    {
+      "path": "wp-content/plugins/elementor/assets/lib/share-link/share-link.min.js",
+      "source": "https://wp3.codev.id/wp-content/plugins/elementor/assets/lib/share-link/share-link.min.js?ver=4.3.3",
+      "blob_sha": "8b578869d4807d56444beeb25862b27711803b76",
+      "size": 2752
+    },
+    {
+      "path": "wp-content/plugins/elementor/assets/js/chunks/nested-accordion.min.js",
+      "source": "https://wp3.codev.id/wp-content/plugins/elementor/assets/js/chunks/nested-accordion.min.js?ver=4.3.3",
+      "blob_sha": "67a605ea7d19cdad0ae4adaa9f681d1624c7e0c0",
+      "size": 38733
+    },
+    {
+      "path": "wp-content/plugins/elementor/assets/css/conditionals/lightbox.min.css",
+      "source": "https://wp3.codev.id/wp-content/plugins/elementor/assets/css/conditionals/lightbox.min.css?ver=4.3.3",
+      "blob_sha": "d6e5b3b69384a7de3282c5440cd2e998332c56f2",
+      "size": 11305
+    },
+    {
+      "path": "wp-content/plugins/elementor/assets/css/conditionals/dialog.min.css",
+      "source": "https://wp3.codev.id/wp-content/plugins/elementor/assets/css/conditionals/dialog.min.css?ver=4.3.3",
+      "blob_sha": "f91894ef04f2f0375fd959fbf0ff6cd7b2e6020b",
+      "size": 16528
     }
-  ]
+  ],
+  "browser_discovered_count": 6
 }
