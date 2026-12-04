@@ -1,0 +1,3 @@
+window.addEventListener( 'load', function() {
+	UAGBButtonChild.init( '.uagb-block-93dfe43f' );
+});
